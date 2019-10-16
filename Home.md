@@ -1,21 +1,4 @@
-</font></p></td>
 
-<img src="https://thumbs.gfycat.com/IndelibleGrossFrilledlizard-size_restricted.gif" width="150" height="100" border="0" alt="Clipart" /></a>
-
-</head>
-<body class="home blog">
-<div id="page" class="hfeed site">
-	
-	<div id="header-top" class="header-bar-wrap">
-		<div id="header-bar" class="header-bar clearfix">
-		</div>
-	</div>
-	<div class="header-main clearfix">
-		<div id="logo" class="site-branding clearfix">
-			<h1 class="site-title"><a href="http://shikotv2019.blogspot.com/" rel="home">SHIKO TV</a></h1>
-			<p class="site-description">
-				🇦🇱INFORMOHU🇦🇱
-			</p>
 		</div>
 		<div class="header-widgets clearfix">
 		</div>
