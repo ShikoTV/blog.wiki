@@ -1,37 +1,4 @@
-
-<font face="Arial"><script>
-
-var mydate=new Date()
-var year=mydate.getYear()
-if (year < 1000)
-year+=1900
-var day=mydate.getDay()
-var month=mydate.getMonth()
-var daym=mydate.getDate()
-if (daym<10)
-daym="0"+daym
-var dayarray=new Array("E Diel","E Hene","E Marte","E Merkure","E Enjte","E Premte","E Shtune")
-var montharray=new Array("Janar","Shkurt","Mars","Prill","Maj","Qershor","Korrik","Gusht","Shtator","Tetor","Nentor","Dhjetor")
-
-myhours = mydate.getHours();
-if (myhours >= 24) {
-myhours = (myhours == 24) ? 24 : myhours - 12; mm = " ";
-}
-else {
-myhours = (myhours == 0) ? 24 : myhours; mm = " ";
-}
-
-myminutes = mydate.getMinutes();
-if (myminutes < 10){
-mytime = ":0" + myminutes;
-}
-else {
-mytime = ":" + myminutes;
-};
-
-document.write("<font color='red' face='Arial' size=1><b>" + myhours + mytime + mm + ", " + dayarray[day]+", "+montharray[month]+" "+daym+", "+year+"</b></font>")
-
-</script></font></p></td>
+</font></p></td>
 
 <img src="https://thumbs.gfycat.com/IndelibleGrossFrilledlizard-size_restricted.gif" width="150" height="100" border="0" alt="Clipart" /></a>
 
