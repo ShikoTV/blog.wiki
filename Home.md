@@ -1,18 +1,4 @@
 
-		</div>
-		<div class="header-widgets clearfix">
-		</div>
-	</div>
-	<nav id="main-navigation" class="primary-navigation navigation clearfix" role="navigation">
-	<ul id="menu-shiko-tv" class="main-navigation-menu">
-		<li id="menu-item-49" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-49"><a href="http://www.google.com/">Google</a></li>
-		<li id="menu-item-46" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-46"><a href="https://www.wikipedia.org/">Wikipedia</a></li>
-		<li id="menu-item-45" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-45"><a href="https://translate.google.com/">Translate</a></li>
-		<li id="menu-item-47" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-47"><a href="https://balkanweb.com/">Balkan Web</a></li>
-		<li id="menu-item-47" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-47"><a href="http://top-channel.tv/">Top Channel</a></li>
-                <li id="menu-item-68" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-68"><a href="https://tvklan.al/">Klan TV</a></li>
-                <li id="menu-item-68" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-68"><a href="http://www.panorama.com.al/">Panorama Online</a></li>
-                <li id="menu-item-68" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-68"><a href="https://joqalbania.com/">JOQ Albania</a></li>
 <li id="menu-item-68" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-68"><a href="https://www.appcreator24.com/app789359/">Shiko TV app Downolad</a>
 
 <!--- kaynak: www.kodbul.org ---><p align="center"><marquee width="auto" bgcolor="#000000"><b><font color="#ff0000">SPORT TV PT</font></b></marquee></p><!--- kaynak: www.kodbul.org --->
