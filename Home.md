@@ -6,9 +6,7 @@
 
 </li>
 
-	</ul>
-	</nav>
-        </header>
+	
         <center>
 <a href="https://sportzonline.co/channels/pt/sporttv1.php"><img alt="SportTv1" height="69" src="https://upload.wikimedia.org/wikipedia/pt/5/5f/Sport.TV1.png" title="SportTV1" width="170"/></a>
 <br>
