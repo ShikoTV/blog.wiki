@@ -1,8 +1,4 @@
-Welcome to the blog wiki!
-﻿<!DOCTYPE html>
-<!--- kaynak: www.kodbul.org ---><p align="center"><marquee width="auto" bgcolor="#000000"><b><font color="#ff0000">SHIKO TV</font></b></marquee></p><!--- kaynak: www.kodbul.org --->
 
-<td height="20" background="http://80.190.202.79/pic/g/gezerdin/bgaa.gif" width="469"><p align="center">
 <font face="Arial"><script>
 
 var mydate=new Date()
