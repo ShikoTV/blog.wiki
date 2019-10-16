@@ -94,13 +94,6 @@ src="logos/tnt.png" title="TNT en vivo" width="90"/></a>
 		<h1 class="entry-title single-entry-title">Shiko TV Informohu per gjithecka </h1>
 <br>
 
-			
-	</div>
-	<footer id="colophon" class="site-footer clearfix" role="contentinfo">
-	<div id="footer-text" class="site-info">
-		<span class="credit-link">© 2019 TV SHIKO TV | TV LIVE</span>
-	</div>
-	</footer>
 </div>
 </body>
 </html>
